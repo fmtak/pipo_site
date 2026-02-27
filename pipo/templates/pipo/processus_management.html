@@ -1,0 +1,50 @@
+
+{% load static %}
+{% for key_proc_manage, value_proc_manage in data_process_management.items %}
+    {% if key_proc_manage == 'management-process' %}
+        <div class={{key_proc_manage}}>
+            {% for key_proc_manage1, value_proc_manage1 in value_proc_manage.items %}
+                {% if key_proc_manage1 == 'subtitle' %}
+                    <h3>
+                        <a href={{value_proc_manage1.src}}>{{value_proc_manage1.title}}</a>
+                    </h3>
+                {% endif %}
+                {% if key_proc_manage1 == 'management-step' %}
+                    <div class={{key_proc_manage1}}>
+                        {% for key_proc_manage2, value_proc_manage2 in value_proc_manage1.items %}
+                            {% for key_proc_manage3, value_proc_manage3 in value_proc_manage2.items %}
+                                {% if key_proc_manage3 == 'direction' %}
+                                        <div class={{value_proc_manage2.class}}>
+                                            <p> 
+                                                <a href={{value_proc_manage2.src}}> {{ value_proc_manage2.description }} </a>
+                                            </p>
+                                        </div>
+                                    {% for key_proc_manage4, value_proc_manage4 in value_proc_manage3.items %}
+                                        {% if key_proc_manage4 == 'img' %}
+                                            {% for key_proc_manage5, value_proc_manage5 in value_proc_manage4.items %}
+                                                {% if key_proc_manage5 == 'path' %}
+                                                    {% for value in value_proc_manage5 %}
+                                                        <a href="" class={{value_proc_manage3.class}}>
+                                                            <img src="{% static value %}" alt={{value_proc_manage4.description}} class={{value_proc_manage4.class}}>
+                                                        </a>
+                                                    {% endfor %}
+                                                {% endif %}
+                                            {% endfor %}
+                                        {% endif %}
+                                    {% endfor %}
+                                {% endif %}
+                            {% endfor %}
+                        {% endfor %}
+                    </div>
+                {% endif %}
+            {% endfor %}
+        </div>
+    {% endif %}
+{% endfor %}
+
+
+
+
+
+
+

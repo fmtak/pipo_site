@@ -1,0 +1,256 @@
+
+/* style pour les pages processus  Management-Realisation-Support*/
+
+
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+html, body {
+    color: #000000;
+    background-color: rgb(184, 43, 43);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+}
+
+body {
+    width: 100%;
+    height: 100%;
+    padding: 0px;
+}
+
+
+
+#header {
+
+    color: #b476d6;
+    background-image: url("assets/headerImagePIPOsanslogo.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* text-align: center; */
+    background-color: rgba(6, 47, 63, 0.925);
+   
+}
+
+
+
+
+
+
+#logo-header {
+
+    color: #8E7CC3;
+    width: 20%;
+    height: 100%;
+    background-color: rgba(6, 47, 63, 0.925);
+    /* border-radius: 50%; */
+    /* padding: 1px; */
+    /* padding-left: 5%; */
+    margin-right: 5%;
+}
+
+#logo-header img {
+
+    height: 80%;
+    width: 100%;
+    /* border-radius: 50%; */
+    opacity: 80%;
+}
+
+
+
+
+#bloc-menu {
+    background-color:#8E7CC3;
+    margin-top: 1%;
+    margin-right: 2%;
+    margin-bottom: 1%;
+    margin-left: 2%;
+    padding: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-align:center;
+    border-radius: 1%;
+    opacity: 80%;
+ }  
+ 
+
+ #bloc-menu a {
+    color: white;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-decoration: none;
+    padding-right: 2%;
+    padding-left: 2%;
+    padding-top: 0.5%;
+    padding-bottom: 0.5%;
+    margin-right: 2%;
+    margin-left: 2%;
+    margin-bottom: 1px;
+    font-weight: bold;
+    opacity: 80%;
+ }
+
+.tab-menu:hover {
+
+    background-color: purple;
+    border-bottom: 2px solid white;
+    /* margin-top: 5px; */
+    /* margin-bottom: 2px; */
+
+}
+.tab-menu.active {
+
+    background-color: purple;
+    border-bottom: 1px solid white;
+    margin: 1px;
+
+}
+
+
+.bloc-center .nav-main-activity {
+
+    text-align: center;
+    font-size: 12px;
+    background-color: white;
+    border-radius: 10px;
+    margin-top: 15px;
+    padding-bottom: 5px;
+    padding-top: 2px;
+}
+
+
+
+.nav-main-activity .realisation-process {
+
+    /* background-color: beige; */
+    /* border: 1px solid grey; */
+    border-radius: 20px;
+    width: 98%;
+    height: 38%;
+    margin-top: 1%;
+    margin-left: 1%;
+    margin-right: 1%;
+    padding: 0%;
+}
+
+.nav-main-activity .realisation-process:hover {
+
+    background-color: rgb(243, 243, 243);
+}
+
+.nav-main-activity .realisation-process:active {
+
+    background-color: rgb(200, 200, 200);
+}
+
+
+.realisation-process h3 a {
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.5em;
+    padding: 5px;
+}
+.realisation-process .realisation {
+
+    border-radius: 20px;
+    padding-left: 2px;
+    padding-right: 2px;
+
+}
+.realisation .realisation-step {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.haut,
+.milieu,
+.bas {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 2px;
+}
+
+
+.tripleArrowLeft {
+
+    margin-right: 20%;
+}
+
+.tripleArrowRight {
+
+    margin-left: 20%;
+}
+
+a {
+    text-decoration: none;
+}
+
+.space {
+    margin-left: 60px;
+    margin-right: 60px;
+}
+.space a {
+    font-variant: small-caps;
+    font-size: 2em;
+    font-weight: bold;
+    display: inline-block;
+    color: rgb(197, 189, 189);
+}
+
+.haut .process-r-step2 {
+
+    margin-left: 20%;
+}
+
+.haut .process-r-step4 {
+
+    margin-right: 20%;
+}
+
+.bas .process-r-step6 {
+
+    margin-left: 20%;
+}
+
+.bas .process-r-step8 {
+
+    margin-right: 20%;
+}
+
+
+
+.process-r-step1,
+.process-r-step2, 
+.process-r-step3,
+.process-r-step4, 
+.process-r-step5, 
+.process-r-step6, 
+.process-r-step7, 
+.process-r-step8 {
+
+    color: black;
+    font-weight: bold;
+    border: 1px solid none;
+    background-color: #B4A7D6;
+    border-radius: 10px;
+    padding-left: 2px;
+    padding-right: 2px;
+    padding-top: 8px;
+    padding-bottom: 10px;
+    text-align: center;
+    font-size: 1em;
+
+}
+

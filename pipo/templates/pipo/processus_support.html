@@ -1,0 +1,109 @@
+
+
+
+{% load static %}
+{% for key_proc_support, value_proc_support in data_process_support.items %}
+    {% if key_proc_support == 'support-process' %}
+        <div class={{key_proc_support}}>
+            {% for key_proc_support1, value_proc_support1 in value_proc_support.items %}
+                {% if key_proc_support1 == 'subtitle' %}
+                    <h3>
+                        <a href={{value_proc_support1.src}}>{{value_proc_support1.title}}</a>
+                    </h3>
+                {% endif %}
+                {% if key_proc_support1 == 'support-step' %}
+                    <div class={{key_proc_support1}}>
+                        {% for key_proc_support2, value_proc_support2 in value_proc_support1.items %}
+                            {% for key_proc_support3, value_proc_support3 in value_proc_support2.items %}
+                                {% if key_proc_support3 == 'direction' %}
+                                        <div class={{value_proc_support2.class}}>
+                                            <p> 
+                                                <a href={{value_proc_support2.src}}> {{ value_proc_support2.description }} </a>
+                                            </p>
+                                        </div>
+                                    {% for key_proc_support4, value_proc_support4 in value_proc_support3.items %}
+                                        {% if key_proc_support4 == 'img' %}
+                                            {% for key_proc_support5, value_proc_support5 in value_proc_support4.items %}
+                                                {% if key_proc_support5 == 'path' %}
+                                                    {% for value in value_proc_support5 %}
+                                                        {% if value %}
+                                                        <a href="" class={{value_proc_support3.class}}>
+                                                            <img src="{% static value %}" alt={{value_proc_support4.description}} class={{value_proc_support4.class}}>
+                                                        </a>
+                                                        {% endif %}
+                                                    {% endfor %}
+                                                {% endif %}
+                                            {% endfor %}
+                                        {% endif %}
+                                    {% endfor %}
+                                {% endif %}
+                            {% endfor %}
+                        {% endfor %}
+                    </div>
+                {% endif %}
+            {% endfor %}
+        </div>
+    {% endif %}
+{% endfor %}
+
+
+
+
+
+
+
+
+
+
+<!-- 
+{% load static %}
+{% for key_proc_support, value_proc_support in data_process_support.items %}
+    {% if key_proc_support == 'support-process' %}
+        <div class={{key_proc_support}}>
+            {% for key_proc_support1, value_proc_support1 in value_proc_support.items %}
+                {% if key_proc_support1 == 'subtitle' %}
+                    <h3>
+                        <a href={{key_proc_support1.src}}>{{key_proc_support1.title}}</a>
+                    </h3>
+                {% endif %}
+                {% if key_proc_support1 == 'support-step' %}
+                    <div class={{key_proc_support1}}>
+                        {% for key_proc_support2, value_proc_support2 in value_proc_support1.items %}
+                            {% for key_proc_support3, value_proc_support3 in value_proc_support2.items %}
+                                {% if key_proc_support3 == 'direction' %}
+                                    <div class={{key_proc_support2.class}}>
+                                        <p> 
+                                            <a href={{key_proc_support2.src}}>{{ key_proc_support2.description }}</a> 
+                                        </p>
+                                    </div>
+                                    {% for key_proc_support4, value_proc_support4 in value_proc_support3.items %}
+                                        {% if key_proc_support4 == 'img' %}
+                                            {% for key_proc_support5, value_proc_support5 in value_proc_support4.items %}
+                                                {% if key_proc_support5 == 'path' %}
+                                                    {% for value in value_proc_support5 %}
+                                                        <a href="" class={{key_proc_support3.class}}>
+                                                            <img src="{% static value %}" alt={{key_proc_support4.description}} class={{key_proc_support4.class}}>
+                                                        </a>
+                                                    {% endfor %}
+                                                {% endif %}
+                                            {% endfor %}
+                                        {% endif %}
+                                    {% endfor %}
+                                {% endif %}
+                            {% endfor %}
+                        {% endfor %}
+                    </div>
+                {% endif %}
+            {% endfor %}
+        </div>
+    {% endif %}
+{% endfor %}
+ -->
+
+
+
+
+
+
+
+

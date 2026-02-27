@@ -1,0 +1,41 @@
+
+
+{% load static %}
+{% for key_base_bloc, value_base_bloc in data_base_content_bloc.items %}
+    {% if key_base_bloc == "second-bloc" %}
+        <div class={{key_base_bloc}}>
+            {% for key_base_bloc1, value_base_bloc1 in value_base_bloc.items %}
+                {% if key_base_bloc1 == 'img1' %}
+                    {% for key_base_bloc2, value_base_bloc2 in value_base_bloc1.items %}
+                        {% if key_base_bloc2 == 'path' %}
+                            {% for img_path in value_base_bloc2 %}
+                                <img src="{% static img_path %}" alt="{{value_base_bloc1.description}}" class="{{value_base_bloc1.class}}">
+                            {% endfor %}
+                        {% endif %}
+                    {% endfor %}
+                {% elif key_base_bloc1 == 'name' %}
+                    <p>{{value_base_bloc.name}}</p>
+                {% elif key_base_bloc1 == 'img2' %}
+                    {% for key_base_bloc2, value_base_bloc2 in value_base_bloc1.items %}
+                        {% if key_base_bloc2 == 'path' %}
+                            {% for img_path in value_base_bloc2 %}
+                                <img src="{% static img_path %}" alt="{{value_base_bloc1.description}}" class="{{value_base_bloc1.class}}">
+                            {% endfor %}
+                        {% endif %}
+                    {% endfor %} 
+                {% endif %}
+            {% endfor %}
+        </div>
+    {% elif key_base_bloc == "add_bloc" %}
+        <div class="second-bloc">
+            <p> {{data_base_content_bloc.add_bloc}} </p>
+        </div>
+    {% endif %}
+    {% empty %}
+    <div class="second-bloc">
+        <p> {{data_base_content_bloc.add_content}} </p>
+    </div>
+{% endfor %}
+
+
+

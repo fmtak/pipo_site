@@ -1,0 +1,211 @@
+
+
+
+{% for key_proc_realisation, value_proc_realisation in data_process_realisation %}
+
+    {% if key_proc_realisation == 'realisation-process' %}
+        <div class={{key_proc_realisation}}>
+            {% for key_proc_realisation1, value_proc_realisation1 in value_proc_realisation.items %}
+                {% if key_proc_realisation1 == 'subtitle' %}
+                <h3>
+                    <a href={{key_proc_realisation1.src}}>{{key_proc_realisation1.title}}</a>
+                </h3>
+                {% elif key_proc_realisation1 == 'realisation-step' %}
+                <div class={{key_proc_realisation.parent}}>
+                    <div class={{key_proc_realisation1}}>
+                    {% for key_proc_realisation2, value_proc_realisation2 in value_proc_realisation1.items %}
+
+                        {% if key_proc_realisation2 == 'haut' %}
+                        <div class={{key_proc_realisation2}}>
+                            {% for key_proc_realisation3, value_proc_realisation3 in value_proc_realisation2.items %}
+                                <div class={{key_proc_realisation3.class}}>
+                                    <a href={{key_proc_realisation3.src}}>
+                                        <p> {{ key_proc_realisation3.description }} </p>
+                                    </a>
+                                </div>
+                                {% for key_proc_realisation4, value_proc_realisation4 in value_proc_realisation3.items %}
+                                    {% if key_proc_realisation4 == direction %}
+                                        {% for key_proc_realisation5, value_proc_realisation5 in value_proc_realisation4.items %}
+                                            {% if key_proc_realisation5 == 'img' %}
+                                                {% for key_proc_realisation5, value_proc_realisation5 in value_proc_realisation4.items %}                                           
+                                                    <img src={{key_proc_realisation5.path}} alt={{key_proc_realisation5.description}} class={{key_proc_realisation5.class}}>
+                                                {% endfor %}
+                                            {% endif %}
+                                        {% endfor %}
+                                        </a>
+                                    {% endif %}
+                                {% endfor %}
+                            {% endfor %}
+                        </div>
+
+
+
+                        {% elif key_proc_realisation2 == 'milieu' %}
+                            <div class={{key_proc_realisation2}}>
+                                {% for key_proc_realisation3, value_proc_realisation3 in value_proc_realisation2.items %}
+                                <div class={{key_proc_realisation3.class}}>
+                                    <a href={{key_proc_realisation3.src}}>
+                                        <p> {{ key_proc_realisation3.description }} </p>
+                                    </a>
+                                </div>
+                                {% for key_proc_realisation4, value_proc_realisation4 in value_proc_realisation3.items %}
+                                    {% if key_proc_realisation4 == direction %}
+                                        {% for key_proc_realisation5, value_proc_realisation5 in value_proc_realisation4.items %}
+                                            {% if key_proc_realisation5 == 'img' %}
+                                                {% for key_proc_realisation5, value_proc_realisation5 in value_proc_realisation4.items %}                                           
+                                                    <img src={{key_proc_realisation5.path}} alt={{key_proc_realisation5.description}} class={{key_proc_realisation5.class}}>
+                                                {% endfor %}
+                                            {% endif %}
+                                        {% endfor %}
+                                        </a>
+                                    {% endif %}
+                                {% endfor %}
+                            {% endfor %}
+                            </div>
+
+
+                            {% elif key_proc_realisation2 == 'bas' %}
+                            <div class={{key_proc_realisation2}}>
+                                {% for key_proc_realisation3, value_proc_realisation3 in value_proc_realisation2.items %}
+                                <div class={{key_proc_realisation3.class}}>
+                                    <a href={{key_proc_realisation3.src}}>
+                                        <p> {{ key_proc_realisation3.description }} </p>
+                                    </a>
+                                </div>
+                                {% for key_proc_realisation4, value_proc_realisation4 in value_proc_realisation3.items %}
+                                    {% if key_proc_realisation4 == direction %}
+                                        {% for key_proc_realisation5, value_proc_realisation5 in value_proc_realisation4.items %}
+                                            {% if key_proc_realisation5 == 'img' %}
+                                                {% for key_proc_realisation5, value_proc_realisation5 in value_proc_realisation4.items %}                                           
+                                                    <img src={{key_proc_realisation5.path}} alt={{key_proc_realisation5.description}} class={{key_proc_realisation5.class}}>
+                                                {% endfor %}
+                                            {% endif %}
+                                        {% endfor %}
+                                        </a>
+                                    {% endif %}
+                                {% endfor %}
+                            {% endfor %}
+                            </div>
+                        {% endif %}
+
+
+    
+                    {% endfor %}
+                </div>
+                {% endif %}
+            {% endfor %}
+        </div>
+    {% endif %}
+
+{% endfor %}
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="realisation-process">
+    <h3>
+        <a href="./maitrise_RR.html">
+            PROCESSUS DE REALISATION
+        </a>
+    </h3>
+    <div class="realisation">
+        <div class="realisation-step">
+
+            <div class="haut">
+                <a href="./maitrise_RR.html">
+                    <div class="process-r-step2">
+                        <p>Amenager les locaux techniques</p>
+                    </div>
+                </a>
+                <a href="" class="icon">
+                    <img src="{% static 'pipo/assets/LeftRightArrow.png' %}" alt="">
+                </a>
+                <a href="/pipo/mise_en_place_detection_extinction_incendie.html">
+                    <div class="process-r-step3">
+                        <p>Mettre en place la detection et extinctiion incendies</p>
+                    </div>
+                </a>
+                <a href="" class="icon">
+                    <img src="{% static 'pipo/assets/LeftRightArrow.png' %}" alt="">
+                </a>
+                <a href="./maitrise_RR.html">
+                    <div class="process-r-step4">
+                        <p>Mettre en place la sécurité electronique <br> (la video surveillance, le contrôle d'accès, l'alarme intrusion)</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="milieu">
+                <a href="" class="icon">
+                    <img src="{% static 'pipo/assets/RightArrow.png' %}" alt="">
+                </a>
+                <a href="./maitrise_RR.html">
+                    <div class="process-r-step1">
+                        <p>Etudes techniqes et Maitrise d'oeuvre</p>
+                    </div>
+                </a>
+                <a href="" class="tripleArrowLeft">
+                    <img src="{% static 'pipo/assets/TripleArrowLeft.png' %}" alt="">
+                </a>
+                <div class="space">
+                    <a href="note">realisation process</a>
+                </div>
+                <a href="" class="tripleArrowRight">
+                    <img src="{% static 'pipo/assets/TripleArrowRight.png' %}" alt="">
+                </a>        
+                <a href="./maitrise_RR.html">
+                    <div class="process-r-step5">
+                        <p>Effectuer les services après ventes</p>
+                    </div>
+                </a>
+                <a href="" class="icon">
+                    <img src="{% static 'pipo/assets/RightArrow.png' %}" alt="">
+                </a>
+            </div>
+
+
+            <div class="bas">
+                <a href="./maitrise_RR.html">
+                    <div class="process-r-step6">
+                        <p>Mettre en place les reseaux electriques et les reseaux de telecommunications</p>
+                    </div>
+                </a>
+                <a href="" class="icon">
+                    <img src="{% static 'pipo/assets/LeftRightArrow.png' %}" alt="">
+                </a>
+                <a href="./maitrise_RR.html">
+                    <div class="process-r-step7">
+                        <p>Mettre en place les infrastructures physiques <br> Data Center <br>
+                            (power cooling supervision)
+                        </p>
+                    </div>
+                </a>
+                <a href="" class="icon">
+                    <img src="{% static 'pipo/assets/LeftRightArrow.png' %}" alt="">
+                </a>
+                <a href="./maitrise_RR.html">
+                    <div class="process-r-step8">
+                        <p>Mettre en place le reseau secouru <br>
+                            (groupe electrogene), ondulé(onduleurs), solaire (panneaux solaires)
+                        </p>
+                    </div>
+                </a>
+            </div>
+
+
+
+        </div>    
+    </div>
+</div>
+
+
+

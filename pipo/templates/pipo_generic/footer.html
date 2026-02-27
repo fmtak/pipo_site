@@ -1,0 +1,128 @@
+
+{% load static %}
+<div class="group">
+    <div class="first-group">
+        {% if data_footer_list.footer.forums %}
+        <h3>
+            {{ data_footer_list.footer.forums.head | safe}}
+            <!-- Forums - Blogs --> 
+        </h3>
+        <ul>
+            {% for key, value in data_footer_list.items %}
+                {% if key == 'footer' %}
+                    {% for key1, value1 in value.items %}
+                        {% if key1 == 'forums' %}
+                            {% for key2, value2 in value1.items %}
+                                {% if key2 == 'forums' %}
+                                    {% for key3, value3 in value2.items %}
+                                        <li class="social-logo"><a href="#"><img src= "{% static value3.src %}" alt=""> <span>{{value3.name }}</span> </a></li>
+                                    {% endfor %}
+                                {% endif %}
+                            {% endfor %}
+                        {% endif %}
+                    {% endfor %}
+                {% endif %}
+                {% empty %}
+                <p>There is no data forum for this section of the footer page</p>
+            {% endfor %}
+        </ul>
+        {% else %}
+        <p>There is no data for this section of the footer page</p>
+        {% endif %}
+    </div>
+
+    <div class="second-group">
+        {% if data_footer_list.footer.missions %}
+        <h3>
+            {{ data_footer_list.footer.missions.head | safe }}
+            <!-- Nos missions: -->
+        </h3>
+        <ul>
+
+            {% for key, value in data_footer_list.items %}
+                {% if key == 'footer' %}
+                    {% for key1, value1 in value.items %}
+                        {% if key1 == 'missions' %}
+                            {% for key2, value2 in value1.items %}
+                                {% if key2 == 'missions' %}
+                                    {% for key3, value3 in value2.items %}
+                                        {% for key4, value4 in value3.items %}
+                                            {% if key4 == 'description' %}
+                                                <li>
+                                                    <input type="checkbox" name="checkbox" class="mission">  {{value4}}
+                                                    <br>
+                                                    <p>
+                                                        {% for val in value3.details %}
+                                                        {{ val }}
+                                                        {% endfor %}
+                                                    </p>
+                                                </li>
+                                            {% endif %}
+                                        {% endfor %}
+                                    {% endfor %}
+                                {% endif %}
+                            {% endfor %}
+                        {% endif %}
+                    {% endfor %}            
+                {% endif %}
+                {% empty %}
+                <p>There is no data forum for this section of the footer page</p>
+            {% endfor %}
+
+        </ul>
+        {% else %}
+        <p>There is no data for this section of the footer page</p>
+        {% endif %}
+    </div>
+</div>
+<div id="bloc-end">
+    <div class="third-group">
+        {% if data_footer_list.footer.contacts %}          
+        <h3>
+            {{data_footer_list.footer.contacts.head}}
+            <!-- CONTACTS -->
+        </h3>
+        <ul>
+            
+            {% for key, value in data_footer_list.items %}
+                {% if key == 'footer' %}
+                    {% for key1, value1 in value.items %}
+                        {% if key1 == 'contacts' %}
+                            {% for key2, value2 in value1.items %}
+                                {% if key2 == 'contacts' %}
+                                    {% for key3, value3 in value2.items %}
+                                        {% if key3 == 'contact1' %}
+                                        {% for key4, value4 in value3.items %}
+                                            {% if key4 == 'details' %}
+                                                {% for val in value4 %}
+                                                    <li> {{ val }}</li>
+                                                {% endfor %}
+                                            {% endif %}
+                                            {% if key4 == 'telephone' %}
+                                                {% for val in value4 %}
+                                                    <li>{{ val }}</li>
+                                                {% endfor %}
+                                            {% endif %}
+                                        {% endfor %}
+                                        {% endif %}
+                                    {% endfor %}
+                                {% endif %}
+                            {% endfor %}
+                        {% endif %}
+                    {% endfor %}            
+                {% endif %}
+                {% empty %}
+                <p>There is no data forum for this section of the footer page</p>
+            {% endfor %}
+
+        </ul>
+        {% endif %}
+    </div>
+    <div class="author">
+        <!-- <img src="{{ logo.src }}" alt=""> -->
+        <p> <script>document.write(new Date().getFullYear()) </script> &copy<a href=""> Pipo engineering technologie</p>
+    </div>                
+</div>
+
+
+

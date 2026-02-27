@@ -1,0 +1,24 @@
+
+
+# Fichiers compilés (Byte-code)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnements virtuels
+.venv/
+venv/
+ENV/
+env/
+
+# Distributions / Paquets
+dist/
+build/
+*.egg-info/
+
+# Variables d'environnement (Sécurité !)
+.env
+
+# Configuration d'éditeurs (Optionnel)
+.vscode/
+.idea/

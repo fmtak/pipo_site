@@ -1,0 +1,46 @@
+
+{% load static %}
+<div class="main-bloc-center">
+
+    <div class="center-before">
+        {% include "./base_navigation_before.html" %}
+    </div>
+
+    <div class="bloc-center">
+
+        <div class="main-bloc-head">
+            <p>
+                Amélioration continue des systèmes de management de la qualité et de la sécurité
+            </p>  
+        </div>
+
+
+        <main class="nav-main-activity">
+            
+            {% include "./processus_management.html" %}
+
+            <div class="bloc-arrow">
+                <img src="{% static 'pipo/assets/UpAndDown.png' %}" alt="">
+            </div>
+
+            {% include "./processus_realisation.html" %}
+
+            <div class="largeArrow-up">
+                <img src="{% static 'pipo/assets/BigDownUp.png' %}" alt="">
+            </div>
+
+            {% include "./processus_support.html" %}
+        </main>
+    </div>
+
+    <div class="center-after">
+        {% include "./base_navigation_after.html" %}
+    </div>
+
+</div> 
+
+
+
+
+
+

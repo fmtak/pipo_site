@@ -1,0 +1,45 @@
+
+
+{% load static %}
+{% for key_base_nav, value_base_nav in data_base_nav.items %}
+    {% if key_base_nav == 'center-after' %}
+            {% for key_base_nav1, value_base_nav1 in value_base_nav.items %}
+                {% if key_base_nav1 == 'img' %}
+                        {% for key_base_nav2, value_base_nav2 in value_base_nav1.items %}
+                            {% if key_base_nav2 == 'path' %}
+                                {% for img_path in value_base_nav2 %}
+                                <div class={{value_base_nav.class}}>
+                                    <img src="{% static img_path %}"  alt={{value_base_nav1.description}}  class={{value_base_nav1.class}} >
+                                </div>
+                                {% endfor %}
+                            {% endif %}
+                        {% endfor %}
+                {% endif %}
+                {% if key_base_nav1 == 'side' %}
+                    {% for key_base_nav3, value_base_nav3 in value_base_nav1.items %}
+                        {% if key_base_nav3 == 'class' %}
+                        <section id={{value_base_nav1.id}}>
+                            {% for key_base_nav4, value_base_nav4 in value_base_nav3.items %}
+                                {% if key_base_nav4 == 'list-bloc' %}
+                                    <div class={{value_base_nav3.value_side}}>
+                                    {% for key_base_nav5, value_base_nav5 in value_base_nav4.items %}
+                                        {% if key_base_nav5 == 'list' %}
+                                            {% for valeur in value_base_nav5 %}
+                                                <a href="./" class= {{value_base_nav4.class_list}}>{{valeur}}</a><br><br>
+                                            {% endfor %}
+                                        {% endif %} 
+                                    {% endfor %}
+                                    </div>
+                                {% endif %}
+                            {% endfor %}
+                        </section>
+                        {% endif %}
+                    {% endfor %}
+                {% endif %}
+            {% endfor %}
+    {% endif %}
+    {% empty %}
+    <a href="./" class="add_menu">Cliquez pour ajoutez le menu</a>
+{% endfor %}
+
+

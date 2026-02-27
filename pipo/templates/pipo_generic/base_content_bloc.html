@@ -1,0 +1,29 @@
+
+
+
+{% for key_base_bloc, value_base_bloc in data_base_content_bloc.items %}
+    {% if key_base_bloc == "second-bloc" %}
+        <div class={{key_base_bloc}}>
+            {% for key_base_bloc1, value_base_bloc1 in value_base_bloc.items %}
+                {% if key_base_bloc1 == 'img1' %}
+                    <img src="{% static {{value_base_bloc.path}} %}" alt={{value_base_bloc.description}} class={{value_base_bloc.class}}>        
+                {% elif key_base_bloc1 == 'name' %}
+                    <p>{{value_base_bloc.name}}</p>
+                {% elif key_base_bloc1 == 'img2' %}
+                    <img src="{% static {{value_base_bloc.path}} %}" alt={{value_base_bloc.description}} class={{value_base_bloc.class}}> 
+                {% endif %}
+            {% endfor %}
+        </div>
+    {% else %}
+        <div class="second-bloc">
+            <p> {{data_base_content_bloc.add_bloc}} </p>
+        </div>
+    {% endif %}
+    {% empty %}
+    <div class="second-bloc">
+        <p> {{data_base_content_bloc.add_content}} </p>
+    </div>
+{% endfor %}
+
+
+

@@ -1,0 +1,18 @@
+
+<nav class="bloc-menu">
+    {% if data_menu_list.menu %}
+    <ul>
+        {% for key, value in data_menu_list.items %}
+            {% if key == 'menu' %}
+                {% for key1, value1 in value.items %}
+                    {% for key2, value2 in value1.items %}
+                        {% if key2 == 'menu_item' %}
+                            <li class="tab-menu"><a href="#">{{value2}}</a></li>
+                        {% endif %}
+                    {% endfor %}
+                {% endfor %}
+            {% endif %}
+        {% endfor %}
+    </ul>
+    {% endif %}
+</nav>

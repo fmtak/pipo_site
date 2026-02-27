@@ -1,0 +1,152 @@
+
+
+{% load static %}
+{% for key_proc_realisation, value_proc_realisation in data_process_realisation.items %}
+    {% if key_proc_realisation == 'realisation-process' %}
+        {% for key_proc_realisation1, value_proc_realisation1 in value_proc_realisation.items %}
+            {% if key_proc_realisation1 == 'realisation-step' %}
+                <div class={{key_proc_realisation}}>
+                        <h3>
+                            <a href={{value_proc_realisation.subtitle.src}}>{{value_proc_realisation.subtitle.title}}</a>
+                        </h3>
+                        <div class={{value_proc_realisation.parent}}>
+                            <div class={{key_proc_realisation1}}>
+                                {% for key_proc_realisation2, value_proc_realisation2 in value_proc_realisation1.items %}
+                                    {% if key_proc_realisation2 == 'haut' %}
+                                        <div class={{key_proc_realisation2}}>
+                                            {% for key_proc_realisation3, value_proc_realisation3 in value_proc_realisation2.items %}
+                                                {% for key_proc_realisation4, value_proc_realisation4 in value_proc_realisation3.items %}
+                                                    {% if key_proc_realisation4 == 'direction' %}
+                                                        {% for key_proc_realisation5, value_proc_realisation5 in value_proc_realisation4.items %}
+                                                            {% if key_proc_realisation5 == 'img' %}
+                                                                {% for key_proc_realisation6, value_proc_realisation6 in value_proc_realisation5.items %} 
+                                                                    {% if key_proc_realisation6 == 'path' %}
+                                                                        {% for img_path in value_proc_realisation6 %}
+                                                                                <div class={{value_proc_realisation3.class}}>
+                                                                                    <p>
+                                                                                        <a href={{value_proc_realisation3.src}}> {{ value_proc_realisation3.description }} </a>
+                                                                                    </p>
+                                                                                </div>
+                                                                            {% if img_path %}
+                                                                                <a href="" class={{value_proc_realisation4.class}}>
+                                                                                    <img src="{% static img_path %}" alt={{value_proc_realisation5.description}} class={{value_proc_realisation5.class}}>
+                                                                                </a>
+                                                                            {% endif %}
+                                                                        {% endfor %}
+                                                                    {% endif %}
+                                                                {% endfor %}
+                                                            {% endif %}
+                                                        {% endfor %}
+                                                    {% endif %}
+                                                {% endfor %}
+                                            {% endfor %}
+                                        </div>
+                                    {% endif %}
+                                    {% if key_proc_realisation2 == 'milieu' %}
+<div class={{key_proc_realisation2}}>
+    {% for key_proc_realisation3, value_proc_realisation3 in value_proc_realisation2.items %}
+        {% if key_proc_realisation3 == 'right_direction' %}
+            {% for key_proc_realisation4, value_proc_realisation4 in value_proc_realisation3.items %}
+                {% if key_proc_realisation4 == 'img' %}
+                    {% for key_proc_realisation5, value_proc_realisation5 in value_proc_realisation4.items %} 
+                        {% if key_proc_realisation5 == 'path' %}
+                            {% for img_path in value_proc_realisation6 %}
+                                {% if img_path %}
+                                    <a href="" class={{value_proc_realisation4.class}}>
+                                        <img src="{% static img_path %}" alt="{{value_proc_realisation5.description}}" class={{value_proc_realisation5.class}}>
+                                    </a>
+                                {% endif %}
+                            {% endfor %}
+                        {% endif %}
+                    {% endfor %}
+                {% endif %}
+            {% endfor %}
+        {% else %}
+            {% for key_proc_realisation4, value_proc_realisation4 in value_proc_realisation3.items %}
+                {% if key_proc_realisation4 == 'direction' %}
+                    {% for key_proc_realisation5, value_proc_realisation5 in value_proc_realisation4.items %}
+                        {% if key_proc_realisation5 == 'img' %}
+                            {% for key_proc_realisation6, value_proc_realisation6 in value_proc_realisation5.items %} 
+                                {% if key_proc_realisation6 == 'path' %}
+                                    {% for img_path in value_proc_realisation6 %}
+                                            <div class={{value_proc_realisation3.class}}>
+                                                <p>
+                                                    <a href={{value_proc_realisation3.src}}> {{ value_proc_realisation3.description }} </a>
+                                                </p>
+                                            </div>
+                                        {% if img_path %}
+                                            <a href="" class={{value_proc_realisation4.class}}>
+                                                <img src="{% static img_path %}" alt={{value_proc_realisation5.description}} class={{value_proc_realisation5.class}}>
+                                            </a>
+                                        {% endif %}
+                                    {% endfor %}
+                                {% endif %}
+                            {% endfor %}
+                        {% endif %}
+                    {% endfor %}
+                {% endif %}
+            {% endfor %}
+        {% endif %}
+    {% endfor %}
+</div>
+{% endif %}
+
+
+
+
+{% if key_proc_realisation2 == 'bas' %}
+<div class={{key_proc_realisation2}}>
+    {% for key_proc_realisation3, value_proc_realisation3 in value_proc_realisation2.items %}
+        {% for key_proc_realisation4, value_proc_realisation4 in value_proc_realisation3.items %}
+            {% if key_proc_realisation4 == 'direction' %} 
+                {% for key_proc_realisation5, value_proc_realisation5 in value_proc_realisation4.items %}
+                    {% if key_proc_realisation5 == 'img' %}
+                        {% for key_proc_realisation6, value_proc_realisation6 in value_proc_realisation5.items %} 
+                            {% if key_proc_realisation6 == 'path' %}
+                                {% for img_path in value_proc_realisation6 %}
+                                        <div class={{value_proc_realisation3.class}}>
+                                            <p>
+                                                <a href={{value_proc_realisation3.src}}> {{ value_proc_realisation3.description }} </a>
+                                            </p>
+                                        </div>
+                                    {% if img_path %}
+                                        <a href="" class={{value_proc_realisation4.class}}>
+                                            <img src="{% static img_path %}" alt={{value_proc_realisation5.description}} class={{value_proc_realisation5.class}}>
+                                        </a>
+                                    {% endif %}
+                                {% endfor %}
+                            {% endif %}
+                        {% endfor %}
+                    {% endif %}
+                {% endfor %}
+            {% endif %}
+        {% endfor %}
+    {% endfor %}
+</div>
+{% endif %}
+
+
+
+
+                                {% endfor %}
+                            </div>
+                        </div>
+                </div>
+            {% endif %}
+        {%  endfor %}
+    {% endif %}
+{% endfor %}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,43 @@
+
+
+{% for key_proc_manage, value_proc_manage in data_process_management.items %}
+    {% if key_proc_manage == 'management-process' %}
+        <div class={{key_proc_manage}}>
+            {% for key_proc_manage1, value_proc_manage1 in value_proc_manage.items %}
+                {% if key_proc_manage1 == 'subtitle' %}
+                <h3>
+                    <a href={{key_proc_manage1.src}}>{{key_proc_manage1.title}}</a>
+                </h3>
+                {% elif key_proc_manage1 == 'management-step' %}
+                    <div class={{key_proc_manage1}}>
+                        {% for key_proc_manage2, value_proc_manage2 in value_proc_manage1.items %}
+                            <div class={{key_proc_manage2.class}}>
+                                <a href={{key_proc_manage2.src}}>
+                                    <p> {{ key_proc_manage2.description }} </p>
+                                </a>
+                            </div>
+                            {% for key_proc_manage3, value_proc_manage3 in value_proc_manage2.items %}
+                                {% if key_proc_manage3 == 'direction' %}
+                                    <a href={{key_proc_manage3.src}}>
+                                        {% for key_proc_manage4, value_proc_manage4 in value_proc_manage3.items %}
+                                            {% if key_proc_manage4 == 'img' %}
+                                                <img src={{key_proc_manage4.path}} alt={{key_proc_manage4.description}} class={{key_proc_manage4.class}}>
+                                            {% endif %}
+                                        {% endfor %}
+                                    </a>
+                                {% endif %}
+                            {% endfor %}
+                        {% endfor %}
+                    </div>
+                {% endif %}
+            {% endfor %}
+        </div>
+    {% endif %}
+{% endfor %}
+
+
+
+
+
+
+

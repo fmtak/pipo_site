@@ -1,0 +1,43 @@
+
+
+
+{% for key_base_nav, value_base_nav in data_base_nav.items %}
+    {% if key_base_nav == 'class' %}
+        {% for key_base_nav1, value_base_nav1 in value_base_nav.items %}
+        <div class={{key_base_nav1}}>
+            {% for key_base_nav2, value_base_nav2 in value_base_nav1.items %}
+                {% if key_base_nav2 == 'class' %}
+                    <div class={{value_base_nav2}}>
+                {% elif key_base_nav2 == 'img' %}
+                        <img src="{% static {{value_base_nav2}} %}" alt="">
+                    </div>
+                {% elif key_base_nav2 == 'side' %}
+                {% for key_base_nav3, value_base_nav3 in value_base_nav2.items %}
+                    {% if key_base_nav3 == 'id' %}
+                        <section id={{value_base_nav3}}>
+                    {% else %}
+
+                    {% endif %}
+                    {% if key_base_nav3 == 'class' %}
+                        {% for key_base_nav4, value_base_nav4 in value_base_nav3.items %}
+                            {% if key_base_nav4 == 'value_side' %}
+                                <div class={{value_base_nav4}}>
+                            {% elif key_base_nav4 == 'list-bloc' %}
+                                {% for key_base_nav5, value_base_nav5 in value_base_nav4.items %}
+                                    <a href="./" class= {{key_base_nav4.class_list}}>{{value_base_nav5}}</a>
+                                {% endfor %}
+                                </div>
+                            {% endif %}
+                        {% endfor %}
+                    {% endif %}
+                    </section>
+                {% endif %}
+            {% endfor %}
+        </div>
+        {% endfor %}
+    {% endif %}
+    {% empty %}
+    <a href="./" class="add_menu">Cliquez pour ajoutez le menu</a>
+{% endfor %}
+
+

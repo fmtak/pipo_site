@@ -1,0 +1,385 @@
+<!doctype html>
+{% load static %}
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pipo Engineeering Sarl</title>
+        <!-- {% load static %} -->
+        <link rel="stylesheet" type="text/css" href="{% static 'pipo/style.css' %}">
+    </head>
+    <body>
+        <!--   Presentation de l'entête de la page, logo  -->
+        <div id="header">
+            <div id="affiche-wrapper">
+                <div class="affiche">
+                    <div id="logo-header">
+                        <img src="{% static 'pipo/assets/Logo.png' %}" alt=""> 
+                    </div>
+                    <div id="header-title">
+                        <h1 id="page-title">
+                            PIPO ENGINEERING Sarl
+                            <p>Energie Durable</p>
+                        </h1>
+                        <h2 class="description-title">
+                            <p>
+                                Ingenierie Energétique et des Télécommunications
+                            </p>
+                        </h2>
+                    </div>  
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu et informations d'entete -->
+        <div id="head-bloc">
+            <nav class="bloc-menu">
+                <ul>
+                    <a href="#"><li class="tab-menu"> ACCUEIL</li></a>
+                    <a href="#"><li class="tab-menu active">PROJETS</li></a>
+                    <a href="#"><li class="tab-menu">ACTIVITES</li></a>
+                    <a href="#"><li class="tab-menu">LOGISTIQUES</li></a>
+                    <a href="#"><li class="tab-menu">FINANCES</li></a>
+                    <a href="#"><li class="tab-menu">PARTENAIRES</li></a>
+                </ul>
+            </nav>
+        </div>
+
+        <!-- menu à revoir -->
+        <!-- Menu et informations d'entete -->
+            <!-- <header class="page-info">
+                <p> PLANIFICATION - MAINTENANCE - REALISATION  DE VOS PROJETS </p>
+            </header>
+            <nav class="announce">
+                <p> NOUS VOUS SOUHAITONS LA BIENVENUE  &nbsp; !!!  !!!  !!!</p>
+            </nav> -->
+        <!-- <div class="menu-wrapper">
+            <nav id="bloc-menu">
+                <a href="#" class="tab-menu">ACCUEIL</a>
+                <a href="#" class="tab-menu">PROJETS</a>
+                <a href="#" class="tab-menu active">ACTIVITES</a>
+                <a href="#" class="tab-menu">LOGISTIQUES</a>
+                <a href="#" class="tab-menu">FINANCES</a>
+                <a href="#" class="tab-menu">PARTENAIRES</a>
+            </nav>
+        </div> -->
+        <!-- construction du centre de la page --> 
+        <main id="main-bloc">
+            <!-- entete du bloc main -->
+            <div id="main-head">
+                <div class="cover3">
+                    <div class="cover2">
+                        <div class="cover1">       
+                            <h2 id="main-bloc-title">
+                                 CARTOGRAPHIE DES ACTIVITES DE PIPO ENGINEERING
+                            </h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Bloc main  -->
+            <main class="main-bloc-center">
+                <div class="center-before">
+                    <div class="down-arrow">
+                        <img src="{% static 'pipo/assets/DownArrow.PNG' %}" alt=""> 
+                    </div>
+                    <section id="cli-needs">
+                        <div class="list-needs">
+                            <a href="./" class="need">CLIENT</a>
+                            <a href="./" class="need">ENTREPRISE</a>
+                            <a href="./" class="need">BESOINS ET EXIGENCES</a>
+                        </div>
+                    </section>
+                </div>
+                <div class="bloc-center">
+                    <div class="main-bloc-head">
+                        <p>
+                            Amélioration continue des systèmes de management de la qualité et de la sécurité
+                        </p>  
+                    </div>
+
+                    <main class="nav-main-activity">
+                        <div class="management-process">
+                            <h3>
+                                <a href="./maitrise_RR.html">
+                                    PROCESSUS DE MANAGEMENT
+                                </a>
+                            </h3>
+                            <div class="management-step">
+                                <a href="./maitrise_RR.html">
+                                    <div class="process-m-step1">
+                                        <p>   Maitriser les risques et la réglémentation</p>
+                                    </div>
+                                </a>
+                                <a href="" class="icon">
+                                    <img src="{% static 'pipo/assets/LeftRightArrow.png' %}" alt="">
+                                </a>
+                                <a href="./maitrise_RR.html">
+                                    <div class="process-m-step2">
+                                        <p>Orientations stratégiques</p>
+                                    </div>
+                                </a>
+                                <a href="" class="icon">
+                                    <img src="{% static 'pipo/assets/LeftRightArrow.png' %}" alt="">
+                                </a>
+                                <a href="./maitrise_RR.html">
+                                    <div class="process-m-step3">
+                                        <p>Ecoute clients</p>
+                                    </div>
+                                        
+                                </a>
+                                <a href="" class="icon">
+                                    <img src="{% static 'pipo/assets/LeftRightArrow.png' %}" alt="">
+                                </a>
+                                <a href="./maitrise_RR.html">
+                                    <div class="process-m-step4">
+                                        <p>Gérer le système d'informations</p>
+                                    </div>
+                                </a>
+                                <a href="" class="icon">
+                                    <img src="{% static 'pipo/assets/LeftRightArrow.png' %}" alt="">
+                                </a>
+                                <a href="./maitrise_RR.html">
+                                    <div class="process-m-step5">
+                                        <p>Mesurer et contrôler la satisfaction clients</p>
+                                    </div>
+                                </a>
+                                <a href="" class="icon">
+                                    <img src="{% static 'pipo/assets/RightArrow.png' %}" alt="">
+                                </a>
+                            </div>
+                        </div>
+
+
+                        <div class="bloc-arrow">
+                            <!-- <img src="/DownArrow" alt=""> -->
+                            <img src="{% static 'pipo/assets/UpAndDown.png' %}" alt="">
+                            <!-- <img src="/UpArrow" alt=""> -->
+                        </div>
+
+                        
+                        <div class="realisation-process">
+                            <h3>
+                                <a href="./maitrise_RR.html">
+                                    PROCESSUS DE REALISATION
+                                </a>
+                            </h3>
+                            <div class="realisation">
+                                <div class="realisation-step">
+
+                                    <div class="haut">
+                                        <a href="./maitrise_RR.html">
+                                            <div class="process-r-step2">
+                                                <p>Amenager les locaux techniques</p>
+                                            </div>
+                                        </a>
+                                        <a href="" class="icon">
+                                            <img src="{% static 'pipo/assets/LeftRightArrow.png' %}" alt="">
+                                        </a>
+                                        <a href="/pipo/mise_en_place_detection_extinction_incendie.html">
+                                            <div class="process-r-step3">
+                                                <p>Mettre en place la detection et extinctiion incendies</p>
+                                            </div>
+                                        </a>
+                                        <a href="" class="icon">
+                                            <img src="{% static 'pipo/assets/LeftRightArrow.png' %}" alt="">
+                                        </a>
+                                        <a href="./maitrise_RR.html">
+                                            <div class="process-r-step4">
+                                                <p>Mettre en place la sécurité electronique <br> (la video surveillance, le contrôle d'accès, l'alarme intrusion)</p>
+                                            </div>
+                                        </a>
+                                    </div>
+
+                                    <div class="milieu">
+                                        <a href="" class="icon">
+                                            <img src="{% static 'pipo/assets/RightArrow.png' %}" alt="">
+                                        </a>
+                                        <a href="./maitrise_RR.html">
+                                            <div class="process-r-step1">
+                                                <p>Etudes techniqes et Maitrise d'oeuvre</p>
+                                            </div>
+                                        </a>
+                                        <a href="" class="tripleArrowLeft">
+                                            <img src="{% static 'pipo/assets/TripleArrowLeft.png' %}" alt="">
+                                        </a>
+                                        <div class="space">
+                                            <a href="note">realisation process</a>
+                                        </div>
+                                        <a href="" class="tripleArrowRight">
+                                            <img src="{% static 'pipo/assets/TripleArrowRight.png' %}" alt="">
+                                        </a>        
+                                        <a href="./maitrise_RR.html">
+                                            <div class="process-r-step5">
+                                                <p>Effectuer les services après ventes</p>
+                                            </div>
+                                        </a>
+                                        <a href="" class="icon">
+                                            <img src="{% static 'pipo/assets/RightArrow.png' %}" alt="">
+                                        </a>
+                                    </div>
+
+
+                                    <div class="bas">
+                                        <a href="./maitrise_RR.html">
+                                            <div class="process-r-step6">
+                                                <p>Mettre en place les reseaux electriques et les reseaux de telecommunications</p>
+                                            </div>
+                                        </a>
+                                        <a href="" class="icon">
+                                            <img src="{% static 'pipo/assets/LeftRightArrow.png' %}" alt="">
+                                        </a>
+                                        <a href="./maitrise_RR.html">
+                                            <div class="process-r-step7">
+                                                <p>Mettre en place les infrastructures physiques <br> Data Center <br>
+                                                    (power cooling supervision)
+                                                </p>
+                                            </div>
+                                        </a>
+                                        <a href="" class="icon">
+                                            <img src="{% static 'pipo/assets/LeftRightArrow.png' %}" alt="">
+                                        </a>
+                                        <a href="./maitrise_RR.html">
+                                            <div class="process-r-step8">
+                                                <p>Mettre en place le reseau secouru <br>
+                                                    (groupe electrogene), ondulé(onduleurs), solaire (panneaux solaires)
+                                                </p>
+                                            </div>
+                                        </a>
+                                        <!-- <a href="" class="icon">
+                                            <img src="{% static 'pipo/assets/LeftRightArrow.jpg' %}" alt="">
+                                        </a> -->
+                                    </div>
+                                    
+ 
+                                </div>    
+                            </div>
+                        </div>
+
+                        <div class="largeArrow-up">
+                            <img src="{% static 'pipo/assets/BigDownUp.png' %}" alt="">
+                        </div>
+
+                        <div class="support-process">
+                            <h3>
+                                <a href="./maitrise_RR.html">
+                                    PROCESSUS DE SUPPORT
+                                </a>
+                            </h3>
+                            <div class="support-step">
+                                <a href="./maitrise_RR.html">
+                                    <div class="process-s-step1">
+                                        <p>Gérer les ressources humaines</p>
+                                    </div>
+                                </a>
+                                <a href="" class="icon">
+                                    <img src="{% static 'pipo/assets/LeftRightArrow.png' %}" alt="">
+                                </a>
+                                <a href="./maitrise_RR.html">
+                                    <div class="process-s-step2">
+                                        <p>Acheter les biens et les services</p>
+                                    </div>
+                                </a>
+                                <a href="" class="icon">
+                                    <img src="{% static 'pipo/assets/LeftRightArrow.png' %}" alt="">
+                                </a>
+                                <a href="./maitrise_RR.html">
+                                    <div class="process-s-step3">
+                                        <p>Gérer les ressources financières</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </main>
+                </div>
+
+                <div class="center-after">
+                    <div class="left-arrow">
+                        <img src="{% static 'pipo/assets/RedArrowLeft.png' %}" alt=""> 
+                    </div>
+                    <section id="cli-satisfaction">
+                        <div class="list-satisfaction">
+                            <a href="./" class="satisfaction">CLIENT</a>
+                            <a href="./" class="satisfaction">ENTREPRISE</a>
+                            <a href="./" class="satisfaction">SATISFACTION</a>
+                        </div>
+                    </section>
+                </div>  
+            </main>                
+                
+            <!-- Bloc secondaire apres le bloc main contenant les informations supplementaires au main -->
+
+            <div class="second-bloc">
+                <img src="{% static 'pipo/assets/botteCasque0.jpg' %}" alt="botte Securite" class="image-botte">
+                <p>PIPO GROUP</p>
+                <img src="{% static 'pipo/assets/Casque.png' %}" alt="" class="image-casque">
+            </div>
+            <div class="second-bloc">
+                <p> Ajoutez du contenu </p>
+            </div>
+        </main>      
+        <!-- </div> -->
+        <!-- <div class="second-bloc">
+            <img src="./assets/botteCasque0.JPG" alt="" class="image-botte">
+            <p>PIPO GROUP </p>
+            <img src="./assets/Casque.JPG" alt="" class="image-casque">
+        </div>
+        <div class="second-bloc">
+            <img src="./assets/botteCasque0.JPG" alt="" class="image-botte">
+            <p>PIPO GROUP </p>
+            <img src="./assets/Casque.JPG" alt="" class="image-casque">
+        </div>
+        <div class="second-bloc">
+            <img src="./assets/botteCasque0.JPG" alt="" class="image-botte">
+            <p>PIPO GROUP </p>
+            <img src="./assets/Casque.JPG" alt="" class="image-casque">
+        </div> -->
+        
+        <!-- Mise en oeuvre du pied de page .footer -->
+        
+        <footer id="page-end">
+            <div class="group">
+                <div class="first-group">
+                    <h3>Forums - Blogs</h3>
+                    <ul>
+                        <li class="social-logo"><a href="#"><img src="{% static 'pipo/assets/youtube.png' %}" alt=""></a>Youtube</li>
+                        <li class="social-logo"><a href="#"><img src="{% static 'pipo/assets/linkedln.png' %}" alt=""></a>linkedln</li>
+                        <li class="social-logo"><a href="#"><img src="{% static 'pipo/assets/twitter.png' %}" alt=""></a>Twitter</li>
+                        <li class="social-logo"><a href="#"><img src="{% static 'pipo/assets/facebook.png' %}" alt=""></a>Facebook</li>
+                        <li class="social-logo"><a href="#"><img src="{% static 'pipo/assets/instagram.png' %}" alt="blank"></a>instagram</li>
+                        <!-- <li class="social-logo"></li> -->
+                    </ul>
+                </div>
+                <div class="second-group">
+                    <h3>Nos missions:</h3>
+                    <ul>
+                        <li><input type="checkbox" name="checkbox" id=""> Etudes des systèmes énergetiques:<br>
+                            <p>
+                                Bâtiment Mini production hydroelectrique, réseau electriques MT/BT, Energie solaire, Durabilité des projets d'energies
+                            </p>
+                        </li>
+                        <li><input type="checkbox" name="checkbox" id=""> Travaux des systèmes énergetiques</li>
+                        <li><input type="checkbox" name="checkbox" id=""> Régulations et tarifications des systèmes énergétiques</li>
+                        <li><input type="checkbox" name="checkbox" id=""> Maintenance des systèmes énergétiques</li>
+                    </ul>
+                </div>
+            </div>
+            <div id="bloc-end">
+                <div class="third-group">            
+                    <h3>CONTACTS</h3>
+                    <ul>
+                        <li>pipoengi@gmail.com</li>
+                        <li>psado@yahoo.com</li><br>
+                        <li>tel: 620202021</li>
+                    </ul>
+                </div>
+                <div class="author">
+                    <p> <script>document.write(new Date().getFullYear()) </script> &copy<a href=""> Pipo engineering technologie</a></p>
+                </div>                
+            </div>
+            
+        </footer>
+        <script type="text/javascript" src=""></script>
+        <script type="text/javascript" src=""></script>
+    </body>
+</html>

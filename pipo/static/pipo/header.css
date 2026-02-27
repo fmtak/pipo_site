@@ -1,0 +1,147 @@
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+
+html {
+    color: #000000;
+    box-sizing: border-box;
+    background-color: #f5f9fc;
+    font-family: Arial, Helvetica, sans-serif;
+    /* bottom: 1px; */
+}
+
+body {
+    
+    color: #000000;
+    /* position: relative; */
+    min-height: 100%;
+    padding: 0px;
+    box-sizing: inherit;
+    /* position: relative; */
+}
+
+
+#header {
+
+    color: #b476d6;
+    background-image: url("assets/headerImagePIPOsanslogo.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: rgba(6, 47, 63, 0.925);
+    top: 0;
+    width: 100%;
+    /* position: fixed; */
+}
+
+
+#affiche-wrapper {
+
+    margin-left: 5%;
+    margin-right: 20%;
+    padding-bottom: 0%;
+    /* margin-top: 5%; */
+    /* padding-top: 15%; */
+}
+
+
+.affiche {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    align-content: center;
+    padding-left: 2%;
+    padding-right: 5%;
+    padding-bottom: 2%;
+    padding-top: 10%;
+    
+}
+
+
+#logo-header {
+
+    color: #8E7CC3;
+    width: 20%;
+    height: 100%;
+    margin-right: 5%;
+}
+
+#logo-header img {
+
+    height: 80%;
+    width: 100%;
+    opacity: 95%;
+}
+
+#logo-header img:hover {
+    padding: 5%;
+    border-radius: 50%;
+    background-color: rgb(170, 134, 16);
+    opacity: 80%;
+} 
+
+#header-title {
+    
+    background-color: #B4A7D6;
+    border-radius: 20px;
+    margin-right: 5%;
+    padding-left: 0.2px;
+    padding-right: 0.2px;
+    padding-bottom: 1%;
+    padding-top: 0.1px;
+    width: 75%;
+    
+}
+
+#header-title:hover {
+
+    padding-top: 2px;
+    padding-left: 1px;
+    padding-right: 1px;
+}
+
+#page-title {
+
+    color: #8E7CC3;
+    font-size: 3em;
+    margin-bottom: 2%;
+    margin-left: 1px;
+    margin-right: 1px;
+    margin-top: 1px;
+    padding: 1px;
+    text-align: center;
+    background-color: white;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    /* border-radius: 20px; */
+}
+
+
+#page-title p {
+
+    color: #8E7CC3;
+    font-size: 0.9em;
+    font-style: oblique;
+    font-weight: bold;
+    padding: 1px;
+    padding-bottom: 1%;
+
+}
+
+.description-title p {
+
+    font-size: 1em;
+    font-weight: bold;
+    padding-bottom: 2%;
+}
+
+p {
+    color: #000000;
+    text-align: center;
+}
+
+

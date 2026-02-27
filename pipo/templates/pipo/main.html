@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="{% static 'pipo/style.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'pipo/footer.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'pipo/header.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'pipo/menu.css' %}">
+    <title>Pipo platform</title>
+</head>
+<body>
+     <!--      include "./header.html"   -->
+
+    <div id="header">
+        <div id="affiche-wrapper">
+            <div class="affiche">
+                {% include "./header.html" %} 
+            </div>
+        </div>
+        <div id="head-bloc">
+            {% include "./menu.html" %} 
+        </div>
+    </div>
+    {% include "./base.html" %} 
+
+    
+
+    <footer id="page-end">
+        {% include "./footer.html" %}
+    </footer>
+    
+</body>
+</html>
